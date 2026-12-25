@@ -153,3 +153,5 @@ add address=89.169.145.53 comment=tv list=forward-coffee-dest
 add address=155.212.204.0/24 comment=max list=forward-coffee-dest
 add address=87.249.247.80/24 comment=hlkiosk list=forward-coffee-dest
 add address=5.227.125.127/23 comment=hlkiosk list=forward-coffee-dest
+add address=212.41.30.75/32 comment=hlkiosk list=forward-coffee-dest
+add address=91.194.226.85 comment=tbank list=forward-coffee-dest
