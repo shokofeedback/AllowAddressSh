@@ -155,3 +155,14 @@ add address=87.249.247.80/24 comment=hlkiosk list=forward-coffee-dest
 add address=5.227.125.127/23 comment=hlkiosk list=forward-coffee-dest
 add address=212.41.30.75/32 comment=hlkiosk list=forward-coffee-dest
 add address=91.194.226.85 comment=tbank list=forward-coffee-dest
+add address=178.130.128.21 comment=tbank list=forward-coffee-dest
+add address=178.130.128.23 comment=tbank list=forward-coffee-dest
+add address=178.130.128.26 comment=tbank list=forward-coffee-dest
+add address=178.130.128.29 comment=tbank list=forward-coffee-dest
+add address=178.130.128.30 comment=tbank list=forward-coffee-dest
+add address=178.130.128.34 comment=tbank list=forward-coffee-dest
+add address=178.130.128.41 comment=tbank list=forward-coffee-dest
+add address=178.130.128.47 comment=tbank list=forward-coffee-dest
+add address=178.130.128.49 comment=tbank list=forward-coffee-dest
+add address=193.17.93.194 comment=tbank list=forward-coffee-dest
+add address=217.175.40.81 comment=tbank list=forward-coffee-dest
