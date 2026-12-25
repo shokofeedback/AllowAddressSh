@@ -288,3 +288,4 @@ add address=tacq-pps.t-bank-app.ru comment=tbank list=forward-coffee-dest
 add address=tm.t-bank-app.ru comment=tbank list=forward-coffee-dest
 add address=jointhub.ru comment=pf-space list=forward-coffee-dest
 add address=net.anydesk.com comment=anydesk list=forward-coffee-dest
+add address=s3.shoko.ru comment=s3 list=forward-coffee-dest
